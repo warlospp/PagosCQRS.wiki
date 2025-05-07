@@ -1,4 +1,4 @@
-🧾 Proyecto CQRS - Documentación del Proyecto
+
 📌 Descripción General
 Este proyecto es una implementación simplificada del patrón CQRS (Command Query Responsibility Segregation) usando ASP.NET Core y SQL Server. Tiene como objetivo mostrar cómo separar las operaciones de escritura (Commands) de las de lectura (Queries) en un sistema de pagos básico.
 
